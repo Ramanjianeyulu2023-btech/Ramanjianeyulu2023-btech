@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Gold Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Boddu%20Venkata%20Ramanjaneyulu&fontSize=44&fontColor=fff" alt="Header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Boddu%20Venkata%20Ramanjaneyulu&fontSize=44&fontColor=fff" alt="Hea[...]"
 
 ### Final Year B.Tech CSE Student | Full Stack Developer | Problem Solver
 
@@ -26,7 +26,7 @@
 
 ## 👤 About Me
 
-**Boddu Venkata Ramanjaneyulu** is a passionate Final Year **Bachelor of Technology, Computer Science & Engineering** student with a keen interest in **Full Stack Development**, **Problem Solving**, and **Real-World Software Architecture**.
+**Boddu Venkata Ramanjaneyulu** is a passionate Final Year **Bachelor of Technology, Computer Science & Engineering** student with a keen interest in **Full Stack Development**, **Problem Solving**, a[...]
 
 Driven by the philosophy of building scalable, efficient, and user-centric applications, I am committed to:
 
@@ -198,7 +198,7 @@ Driven by the philosophy of building scalable, efficient, and user-centric appli
 
 | Platform | Link |
 |:---------|:-----|
-| 📧 **Email** | [bodduramanji21@gmail.com](mailto:bodduramanji21@gmail.com) |
+| 📧 **Email** | [venkataramanjaneyulu12@gmail.com](mailto:venkataramanjaneyulu12@gmail.com) |
 | 🐙 **GitHub** | [@Ramanjianeyulu2023-btech](https://github.com/Ramanjianeyulu2023-btech) |
 | 💼 **LinkedIn** | [Add your Linkwww.linkedin.com/in/b-venkata-ramanjaneyulu-91403a304edIn URL] |
 | 🏆 **LeetCode** | [Add your LeetCode URL] |
