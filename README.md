@@ -26,7 +26,18 @@
 
 ## 👤 About Me
 
-**Boddu Venkata Ramanjaneyulu** is a passionate Final Year **Bachelor of Technology, Computer Science & Engineering** student with a keen interest in **Full Stack Development**, **Problem Solving**, a[...]
+**BODDU VENKATA RAMANJANEYULU (he/him)** — Final Year Bachelor of Technology in Computer Science & Engineering. I build user-centric, scalable web applications and enjoy solving algorithmic problems. My focus areas are Full Stack Development (frontend + backend), backend architecture, and competitive programming.
+
+I am currently:
+
+- Open to internship and collaboration opportunities in Full Stack / Backend development
+- Improving my skills in data structures & algorithms, system design, and cloud basics
+
+Contact & Links:
+
+- ✉️ Email: [venkataramanjaneyulu12@gmail.com](mailto:venkataramanjaneyulu12@gmail.com)
+- 🔗 LinkedIn: https://www.linkedin.com/in/b-venkata-ramanjaneyulu-91403a304
+- 🐙 GitHub: https://github.com/Ramanjianeyulu2023-btech
 
 Driven by the philosophy of building scalable, efficient, and user-centric applications, I am committed to:
 
@@ -200,7 +211,7 @@ Driven by the philosophy of building scalable, efficient, and user-centric appli
 |:---------|:-----|
 | 📧 **Email** | [venkataramanjaneyulu12@gmail.com](mailto:venkataramanjaneyulu12@gmail.com) |
 | 🐙 **GitHub** | [@Ramanjianeyulu2023-btech](https://github.com/Ramanjianeyulu2023-btech) |
-| 💼 **LinkedIn** | [Add your Linkwww.linkedin.com/in/b-venkata-ramanjaneyulu-91403a304edIn URL] |
+| 💼 **LinkedIn** | [B. Venkata Ramanjaneyulu](https://www.linkedin.com/in/b-venkata-ramanjaneyulu-91403a304) |
 | 🏆 **LeetCode** | [Add your LeetCode URL] |
 | 📱 **Twitter/X** | [Add your Twitter URL] |
 
